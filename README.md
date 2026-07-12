@@ -1,6 +1,6 @@
 # calc-utils
 
-A tiny collection of basic math utilities, writen in Python with no external dependencies.
+A tiny collection of basic math utilities, written in Python with no external dependencies.
 
 ## Usage
 
